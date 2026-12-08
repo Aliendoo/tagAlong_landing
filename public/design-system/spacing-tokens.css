@@ -1,0 +1,12 @@
+/* TagAlong spacing: use the same numeric values in native iOS points. */
+:root {
+  --space-4: 4px; --space-8: 8px; --space-12: 12px; --space-16: 16px;
+  --space-20: 20px; --space-24: 24px; --space-32: 32px; --space-48: 48px;
+  --space-inline: var(--space-8); --space-control-group: var(--space-12);
+  --space-card-inset: var(--space-16); --space-card-inset-roomy: var(--space-20);
+  --space-screen-inset: var(--space-20); --space-field-group: var(--space-24);
+  --space-section: var(--space-32); --space-heading-content: var(--space-16);
+  --space-action-tray: var(--space-12);
+  --button-label-gap: var(--space-inline); --button-group-gap: var(--space-control-group);
+  --button-page-inset: var(--space-screen-inset);
+}

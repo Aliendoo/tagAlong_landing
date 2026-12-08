@@ -65,3 +65,6 @@ For bottom CTAs, use a safe-area-aware container such as `safeAreaInset(edge: .b
 - [Apple Buttons](https://developer.apple.com/design/human-interface-guidelines/buttons)
 - [Apple Typography](https://developer.apple.com/design/human-interface-guidelines/typography)
 - [Apple Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility)
+
+## Related spacing specification
+See [TagAlong iOS spacing](spacing.md) for screen margins, card insets, field groups, section spacing, and safe-area-aware action trays.
