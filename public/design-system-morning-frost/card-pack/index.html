@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TagAlong · Travel cards</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet"><link href="welcome.css" rel="stylesheet">
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <main class="workspace">
+    <section class="intro" aria-label="Preview controls">
+      <span class="eyebrow">Your people. Your next adventure.</span>
+      <h1>A little<br><em>wander.</em></h1><p class="welcome-copy">Open a pack of possibilities.<br> Keep the places you love.</p>
+      <div class="directions" aria-label="Card material">
+        <button class="direction" data-finish="paper" aria-pressed="false"><span class="swatch paper"></span>Paper</button>
+        <button class="direction" data-finish="glass" aria-pressed="true"><span class="swatch glass"></span>Frosted</button>
+        <button class="direction" data-finish="foil" aria-pressed="false"><span class="swatch foil"></span>Foil</button>
+      </div>
+      <button class="replay" id="replay"><svg class="icon"><use href="assets/icons.svg#arrow-uturn-left"/></svg>Replay pack</button>
+
+    </section>
+    <div class="phone-wrap">
+      <div class="phone finish-glass" id="phone">
+        <div class="statusbar" aria-hidden="true"><span>9:41</span><span class="island"></span><span class="signal">▮▮▮ ▰</span></div>
+        <div class="vote-screen" id="vote-screen" inert>
+          <div class="phone-head">
+            <button class="icon-btn" id="restart" aria-label="Back to pack"><svg class="icon"><use href="assets/icons.svg#arrow-left"/></svg></button>
+            <h2>Keep or pass?</h2>
+            <button class="icon-btn" id="undo" aria-label="Undo last vote" disabled><svg class="icon"><use href="assets/icons.svg#arrow-uturn-left"/></svg></button>
+          </div>
+          <div class="progress"><span id="counter">1 / 5</span><div class="progress-track" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div></div>
+          <div class="scene" id="scene">
+            <div class="card under two" aria-hidden="true"></div><div class="card under" aria-hidden="true"></div>
+            <article class="card card-main" id="card" aria-label="Budapest, Hungary">
+              <div class="photo"><img id="destination-photo" src="assets/budapest.webp" alt="Budapest at night"><span class="card-tag" id="category">City escape</span></div>
+              <div class="card-copy"><div><h3 id="destination">Budapest</h3><p class="country"><svg class="icon"><use href="assets/icons.svg#map-pin"/></svg><span id="country">Hungary</span></p></div><span class="card-number" id="serial" aria-hidden="true">01</span></div>
+            </article>
+          </div>
+          <div class="vote-controls" aria-label="Vote on this location">
+            <button class="vote-control" data-vote="pass"><img src="assets/vote-no.png" alt=""><span>Pass</span></button>
+            <button class="vote-control maybe" data-vote="maybe"><img src="assets/vote-maybe.png" alt=""><span>Maybe</span></button>
+            <button class="vote-control" data-vote="keep"><img src="assets/vote-yes.png" alt=""><span>Keep</span></button>
+          </div>
+        </div>
+        <section class="pack-screen" id="pack-screen" aria-label="Discovery pack">
+          <div class="pack-heading"><span class="brand">TagAlong</span><span class="pack-count"><svg class="icon"><use href="assets/icons.svg#square-3-stack-3d"/></svg>5 places</span></div>
+          <div class="pack-stage" id="pack-stage" role="img" aria-label="Three-dimensional blue foil discovery pack">
+            <div class="pack-fallback" aria-hidden="true"><span>TagAlong</span><div class="water-mark">✦</div><strong>Wander.</strong><small>VOL. 01 · 5 PLACES</small></div>
+          </div>
+          <div class="pack-actions"><button class="primary" id="open-pack">Open pack</button><button class="skip" id="skip-pack">Skip</button></div>
+        </section>
+        <section class="done" id="done" hidden aria-label="Voting complete">
+          <img src="assets/vote-yes.png" alt="">
+          <h2>All set.</h2>
+          <p id="summary"></p><button class="primary" id="again">Another look <svg class="icon"><use href="assets/icons.svg#arrow-uturn-left"/></svg></button>
+        </section>
+        <div class="homebar" aria-hidden="true"></div>
+        <p id="feedback" class="sr-only" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

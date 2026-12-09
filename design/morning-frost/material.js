@@ -1,6 +1,8 @@
 import {
   ShaderMount,
   meshGradientFragmentShader,
+  metaballsFragmentShader,
+  getShaderNoiseTexture,
   getShaderColorFromString,
   defaultObjectSizing,
   ShaderFitOptions,
@@ -13,7 +15,7 @@ const toggle = document.getElementById('frost-drift');
 const status = document.getElementById('frost-drift-status');
 const mounts = [];
 const palettes = {
-  mist: ['#F4FBFFFF', '#FFFFFF00', '#FFFFFF00', '#DDEDF9D9', '#FFFFFF00', '#B4DCFA38', '#FFFFFF00', '#FFFFFF00'],
+  mist: ['#EAF7FFBA', '#BBDFF3A8', '#FFFFFFB8', '#92BEE2B8'],
   sky: ['#A6DDFF', '#65B8F4', '#EAF7FF', '#83B5F1', '#B2ECFF'],
   air: ['#F5FBFF', '#B4DCFA', '#8FCBF5', '#E5F5FF', '#C5E4FF'],
   water: ['#E5F5FF', '#92C9F3', '#F5FBFF', '#B6D5FA', '#DDEDF9'],
@@ -23,29 +25,50 @@ const sizing = Object.fromEntries(Object.entries(defaultObjectSizing).map(([key,
   `u_${key}`, key === 'fit' ? ShaderFitOptions.cover : value,
 ]));
 
-document.querySelectorAll('[data-paper-flow]').forEach((host, index) => {
-  const isCard = Boolean(host.closest('.paper-popup'));
-  const colors = isCard ? palettes.mist : (palettes[host.dataset.paperFlow] || palettes.air);
+async function mountMaterials() {
+  let noiseTexture;
   try {
-    const mount = new ShaderMount(host, meshGradientFragmentShader, {
-      ...sizing,
-      u_colors: colors.map(color => getShaderColorFromString(color)),
-      u_colorsCount: colors.length,
-      u_distortion: isCard ? .65 : .48,
-      u_swirl: isCard ? .16 : .24,
-      u_grainMixer: isCard ? .001 : .004,
-      u_grainOverlay: isCard ? .002 : .008,
-      u_scale: .9,
-    }, { alpha: true, premultipliedAlpha: true }, 0, 6500 + index * 3700, 1, 900000);
-    mounts.push({ mount, speed: isCard ? .12 : .075 });
-    host.dataset.paperState = 'ready';
-    host.querySelector('canvas')?.setAttribute('aria-hidden', 'true');
+    noiseTexture = getShaderNoiseTexture();
+    await noiseTexture?.decode();
   } catch {
-    // The same quiet colors remain available as a static CSS material.
-    host.querySelector('canvas')?.remove();
-    host.dataset.paperState = 'fallback';
+    noiseTexture = undefined;
   }
-});
+  document.querySelectorAll('[data-paper-flow]').forEach((host, index) => {
+    const isCard = Boolean(host.closest('.paper-popup'));
+    const colors = isCard ? palettes.mist : (palettes[host.dataset.paperFlow] || palettes.air);
+    try {
+      if (isCard && !noiseTexture) throw new Error('Texture unavailable');
+      const uniforms = {
+        ...sizing,
+        u_colors: colors.map(color => getShaderColorFromString(color)),
+        u_colorsCount: colors.length,
+        ...(isCard ? {
+          u_colorBack: [0, 0, 0, 0],
+          u_count: 4,
+          u_size: 1.12,
+          u_scale: 1.25,
+          u_noiseTexture: noiseTexture,
+        } : {
+          u_distortion: .48,
+          u_swirl: .24,
+          u_grainMixer: .004,
+          u_grainOverlay: .008,
+          u_scale: .9,
+        }),
+      };
+      const mount = new ShaderMount(host, isCard ? metaballsFragmentShader : meshGradientFragmentShader,
+        uniforms, { alpha: true, premultipliedAlpha: true }, 0, 6500 + index * 3700, 1, 900000);
+      mounts.push({ mount, speed: isCard ? .14 : .04 });
+      host.dataset.paperState = 'ready';
+      host.dataset.paperEffect = isCard ? 'liquid-blobs' : 'mesh';
+      host.querySelector('canvas')?.setAttribute('aria-hidden', 'true');
+    } catch {
+      host.querySelector('canvas')?.remove();
+      host.dataset.paperState = 'fallback';
+    }
+  });
+  updateMotion();
+}
 
 function updateMotion() {
   const restricted = reduceMotion.matches || reduceTransparency.matches;
@@ -61,7 +84,14 @@ toggle.checked = !reduceMotion.matches;
 toggle.addEventListener('change', updateMotion);
 reduceMotion.addEventListener('change', updateMotion);
 reduceTransparency.addEventListener('change', updateMotion);
-updateMotion();
+mountMaterials();
 
 window.addEventListener('pagehide', () => mounts.forEach(({ mount }) => mount.setSpeed(0)));
 window.addEventListener('pageshow', updateMotion);
+
+const packFrame=document.getElementById('welcome-pack');
+window.addEventListener('message',event=>{
+  if(event.origin!==location.origin||event.source!==packFrame?.contentWindow||event.data?.type!=='tagalong-pack-height')return;
+  const height=Number(event.data.height);
+  if(Number.isFinite(height)&&height>=500&&height<=1600)packFrame.style.height=`${height}px`;
+});
