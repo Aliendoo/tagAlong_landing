@@ -15,12 +15,17 @@ Butter (#FFF0B3) remains a small accent on the original primary CTA; the origina
 periwinkle and neutral frost fills are inherited unchanged. Create trip has no
 extra arrow. Functional back and submit icons retain their meaning.
 
-The availability specimens restore a directional 125-degree dark-to-light gradient:
-Midnight Ink (#173655) to Soft Blue (#759CD0), and Soft Blue to Open Sky (#DDEDF9).
-The gradient shifts gently over 18 seconds, then reverses smoothly. A low-opacity
-Paper shader adds a soft moving sheen without obscuring the directional gradient.
-The frosted content pane uses 76% white to keep labels legible over the dark end.
-The same Gentle drift toggle and reduced-motion preferences pause both layers.
+The availability specimens keep a directional 125-degree dark-to-light gradient:
+Midnight Ink (#173655) through Soft Blue (#759CD0) to Open Sky (#DDEDF9), and
+Soft Blue through clear sky to a bright frosted white (#F5FBFF).
+
+A transparent Paper Mesh Gradient layer creates luminous mist above that steady
+base. Clear stops leave deep blue visible while pearl and pale-blue pools move
+across it. The whole gradient no longer slides back and forth. Card shaders use
+speed 0.12, distortion 0.65, swirl 0.16, grain mixer 0.001 and grain overlay 0.002.
+Only the mist canvas receives a 6px blur. The content pane is 70% white;
+labels and buttons stay still and crisp. The same
+Gentle drift toggle and reduced-motion preferences pause the mist.
 Grain is deliberately fine rather than a visible noisy texture.
 
 ## Motion and geometry
