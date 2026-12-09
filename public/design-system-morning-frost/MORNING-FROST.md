@@ -6,9 +6,10 @@ This version lives at `/design-system-morning-frost/`.
 ## Material
 
 Keep the original rounded controls, their defined fills, and their playful bounce.
-The moving paper gradient belongs behind the controls and cards. It now uses
-only Morning Mist (#F5F5F5), Open Sky (#DDEDF9), pearl white, and powder blues
-(#C7DDF2, #DBE7F4, #B8D3EC, #CADBF0). No yellow or lavender washes.
+The moving paper gradient belongs behind the controls and cards. The hero uses
+brighter sky blues (#A6DDFF, #65B8F4, #83B5F1), icy cyan (#B2ECFF) and luminous
+white (#EAF7FF). Card specimens use lighter tints with Midnight Ink labels.
+No yellow or lavender washes. The original core color tokens are unchanged.
 
 Butter (#FFF0B3) remains a small accent on the original primary CTA; the original
 periwinkle and neutral frost fills are inherited unchanged. Create trip has no
@@ -19,8 +20,8 @@ Grain is deliberately fine rather than a visible noisy texture.
 
 ## Motion and geometry
 
-Paper Mesh Gradient: speed 0.075, distortion 0.32, swirl 0.18,
-grain mixer 0.025 and grain overlay 0.035. One canvas per demonstration scene,
+Paper Mesh Gradient: speed 0.075, distortion 0.48, swirl 0.24,
+grain mixer 0.004 and grain overlay 0.008. One canvas per demonstration scene,
 not per button; each is capped at 900,000 pixels. The mount suspends animation
 when the scene is offscreen. The Gentle drift toggle pauses all new gradients.
 Reduced Motion and Reduced Transparency make the new gradients still.

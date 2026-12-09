@@ -3,12 +3,28 @@
   background: #F5F5F5;
 }
 .frost-variation header {
-  background: #F5F5F5;
+  background: #A6DDFF;
   isolation: isolate;
 }
 .frost-variation .intro .eyebrow { color: #526780; }
 .frost-variation header h1 { color: #173655; text-shadow: none; }
-.frost-variation header .badge { background: #ffffff75; backdrop-filter: blur(18px); }
+.frost-variation header .badge { background: #ffffff40; backdrop-filter: blur(18px); }
+.frost-variation header .brand {
+  background: #ffffff40;
+  backdrop-filter: blur(18px) saturate(1.1);
+  -webkit-backdrop-filter: blur(18px) saturate(1.1);
+  box-shadow: inset 0 1px 0 #ffffffa3, 0 6px 24px #2c75b510;
+}
+.frost-variation header h1 span { color: #205694; }
+.frost-variation header .intro p { font-weight: 500; }
+.frost-variation header::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, transparent 72%, #F5F5F5);
+  pointer-events: none;
+}
 .paper-flow {
   position: absolute;
   inset: 0;
@@ -16,9 +32,13 @@
   z-index: -1;
   overflow: hidden;
   pointer-events: none;
-  background: radial-gradient(ellipse at 10% 30%, #c7ddf280, transparent 65%),
-    radial-gradient(ellipse at 90% 80%, #b8d3ec75, transparent 65%),
-    linear-gradient(145deg, #F5F5F5, #DDEDF9 60%, #F5F5F5);
+  background: radial-gradient(ellipse at 10% 30%, #8fcbf580, transparent 65%),
+    radial-gradient(ellipse at 90% 80%, #92c9f380, transparent 65%),
+    linear-gradient(145deg, #E5F5FF, #B4DCFA 60%, #F5FBFF);
+}
+.paper-flow[data-paper-flow="sky"] {
+  background: radial-gradient(ellipse at 70% 20%, #B2ECFF, transparent 60%),
+    linear-gradient(125deg, #65B8F4, #EAF7FF 55%, #83B5F1);
 }
 .paper-flow[data-paper-state="ready"] { background: transparent; }
 .paper-flow canvas { display: block; width: 100%; height: 100%; }
@@ -56,8 +76,8 @@
 .frost-variation .size-demo {
   position: relative;
   background: #ffffff38;
-  backdrop-filter: blur(16px) saturate(.86);
-  -webkit-backdrop-filter: blur(16px) saturate(.86);
+  backdrop-filter: blur(16px) saturate(1.08);
+  -webkit-backdrop-filter: blur(16px) saturate(1.08);
   box-shadow: inset 0 1px 0 #ffffffaa, 0 10px 30px #17365506;
 }
 .frost-variation .paper-popup {
@@ -66,14 +86,14 @@
 }
 .frost-variation .availability-glass {
   background: #ffffff65;
-  backdrop-filter: blur(18px) saturate(.8);
-  -webkit-backdrop-filter: blur(18px) saturate(.8);
+  backdrop-filter: blur(18px) saturate(1.08);
+  -webkit-backdrop-filter: blur(18px) saturate(1.08);
   box-shadow: inset 0 1px 0 #ffffffad, 0 8px 24px #1736550a;
 }
 .frost-variation .paper-popup::before { display: none; }
 .frost-variation .goo-stage { position: relative; isolation: isolate; background: transparent; }
 .frost-variation .glass-demo {
-  background: radial-gradient(ellipse at 90% 30%, #c7ddf280, transparent 65%),
+  background: radial-gradient(ellipse at 90% 30%, #8fcbf580, transparent 65%),
     linear-gradient(130deg, #DDEDF9, #DBE7F4, #F5F5F5);
 }
 /* Buttons inherit the original system: defined fills, readable labels, and playful springs. */

@@ -13,9 +13,10 @@ const toggle = document.getElementById('frost-drift');
 const status = document.getElementById('frost-drift-status');
 const mounts = [];
 const palettes = {
-  air: ['#F5F5F5', '#DDEDF9', '#C7DDF2', '#FFFFFF', '#DBE7F4'],
-  water: ['#DDEDF9', '#B8D3EC', '#F5F5F5', '#CADBF0', '#FFFFFF'],
-  morning: ['#F5F5F5', '#DDEDF9', '#C7DDF2', '#FFFFFF', '#DBE7F4'],
+  sky: ['#A6DDFF', '#65B8F4', '#EAF7FF', '#83B5F1', '#B2ECFF'],
+  air: ['#F5FBFF', '#B4DCFA', '#8FCBF5', '#E5F5FF', '#C5E4FF'],
+  water: ['#E5F5FF', '#92C9F3', '#F5FBFF', '#B6D5FA', '#DDEDF9'],
+  morning: ['#F2FAFF', '#B8E0FB', '#94C8F2', '#FFFFFF', '#D4E6FD'],
 };
 const sizing = Object.fromEntries(Object.entries(defaultObjectSizing).map(([key, value]) => [
   `u_${key}`, key === 'fit' ? ShaderFitOptions.cover : value,
@@ -28,10 +29,10 @@ document.querySelectorAll('[data-paper-flow]').forEach((host, index) => {
       ...sizing,
       u_colors: colors.map(color => getShaderColorFromString(color)),
       u_colorsCount: colors.length,
-      u_distortion: .32,
-      u_swirl: .18,
-      u_grainMixer: .025,
-      u_grainOverlay: .035,
+      u_distortion: .48,
+      u_swirl: .24,
+      u_grainMixer: .004,
+      u_grainOverlay: .008,
       u_scale: .9,
     }, { alpha: true, premultipliedAlpha: true }, 0, 6500 + index * 3700, 1, 900000);
     mounts.push(mount);
