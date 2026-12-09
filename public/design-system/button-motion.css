@@ -1,0 +1,86 @@
+/* Round, springy surfaces inside fixed button hit areas. */
+:root { --button-spring-duration: 560ms; --button-spring-press: .96 .90; }
+body button[data-spring] {
+  --spring-fill: linear-gradient(165deg, color-mix(in srgb, var(--color-action) 90%, white), var(--color-action));
+  --spring-ink: var(--color-on-action);
+  position: relative;
+  isolation: isolate;
+  border-radius: 999px;
+  background: transparent !important;
+  border-color: transparent;
+  color: var(--spring-ink) !important;
+  box-shadow: none;
+  transform: none !important;
+  overflow: visible;
+}
+body button[data-spring]::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: var(--spring-fill);
+  box-shadow: inset 0 1px 0 #ffffff66, 0 3px 9px #1736550a;
+  backdrop-filter: blur(14px);
+  pointer-events: none;
+  transition: scale 90ms ease-out;
+}
+button[data-spring] > .spring-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: inherit;
+  pointer-events: none;
+  transition: scale 90ms ease-out;
+}
+body button[data-spring]:is(.secondary,.chip,.spacing-back) {
+  --spring-fill: linear-gradient(150deg, #ffffffed, #ddedf9dc);
+  --spring-ink: var(--color-text);
+}
+body button[data-spring][aria-pressed="true"] {
+  --spring-fill: var(--color-action-pressed);
+  --spring-ink: #fff;
+}
+body button[data-spring]:hover:enabled {
+  --spring-fill: var(--color-action-hover);
+  --spring-ink: #fff;
+}
+body button[data-spring]:active:enabled {
+  --spring-fill: var(--color-action-pressed);
+  --spring-ink: #fff;
+}
+body button[data-spring]:disabled {
+  --spring-fill: #E7EDF4;
+  --spring-ink: var(--color-text-secondary);
+}
+button[data-spring]:active:enabled::before,
+button[data-spring]:active:enabled > .spring-label { scale: var(--button-spring-press); }
+button[data-spring].is-bouncing::before,
+button[data-spring].is-bouncing > .spring-label {
+  animation: button-spring var(--button-spring-duration) ease-out both;
+}
+@keyframes button-spring {
+  0% { scale: .96 .90; }
+  36% { scale: 1.06 1.08; }
+  62% { scale: .98 .97; }
+  82% { scale: 1.015 1.02; }
+  100% { scale: 1; }
+}
+body .votes .vote button:is(:hover,:active) { transform: none; }
+.votes .vote button img { transition: scale 90ms ease-out; }
+.votes .vote button:active img { scale: .90; }
+.liquid-pill-mount .aceternity-pill, .liquid-pill-mount > .frost-pill {
+  transition: scale 90ms ease-out;
+}
+.liquid-pill-mount:active .aceternity-pill,
+.liquid-pill-mount:active > .frost-pill { scale: .96 .90; }
+.sky-phone .sky-title { top: 230px; }
+@media (prefers-reduced-motion: reduce) {
+  button[data-spring]::before, button[data-spring] > .spring-label,
+  .votes .vote button img, .liquid-pill-mount .aceternity-pill,
+  .liquid-pill-mount > .frost-pill { scale: none !important; animation: none !important; transition: none !important; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  body button[data-spring]::before { backdrop-filter: none; }
+  body button[data-spring]:is(.secondary,.chip,.spacing-back) { --spring-fill: #fff; }
+}
