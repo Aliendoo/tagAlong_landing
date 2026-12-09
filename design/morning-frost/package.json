@@ -1,0 +1,14 @@
+{
+  "name": "tagalong-morning-frost",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild material.js --bundle --minify --format=iife --outfile=../../public/design-system-morning-frost/morning-frost.bundle.js"
+  },
+  "dependencies": {
+    "@paper-design/shaders": "0.0.84"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

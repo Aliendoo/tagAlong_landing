@@ -1,0 +1,32 @@
+{
+  "commit": "32180ec",
+  "publicPath": "/design-system/",
+  "files": {
+    "button-colors.css": "c58a6dddc269a2c4713b5d0533846a8bf36a5181ba5cc407cda517e49b4d4d75",
+    "HEROICONS-LICENSE.txt": "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985",
+    "Nuova scena.mtl": "742be748e2fe5cf87d1416031b63231ed75e67b2d39852d3ee97922665373ebf",
+    "index.html": "18d9bf43a4c499854ea46a225bd1a58bba8c771af1f8ac0b4461511177aa190d",
+    "spacing.css": "de3c4da3b4e2e89cdc587ceda7f64134d8f58b33f359c8821da67af8c8fbeda3",
+    "paper-airplane.js": "8c4940e2a80080954c06b4f955c03c950775e8b9f5f16ac96c56cba0989b148b",
+    "vote-maybe.png": "7618d7df6a07bd49a9e89b6b5cc6c7feec0ef61490dbf57cd49a41054a72658d",
+    "vote-no.png": "2cdfcc897f6ead81e912a6981fd5523186e79950d7dfa2f2d4a13cbab87d7d6c",
+    "swipe-budapest.webp": "63290e613265cfb3026a2aa0322102e8ea94a64075e28ae012801ecc6644faa8",
+    "TagAlongSpacing.swift": "891159497c540bff24c14eab7b23d9fefd49681d5f7c4fdd8937f799232bca4c",
+    "shader.bundle.css": "a4b2d64667026e751297e094201f21a28a369c5dc55733d58b1526ef2379c50b",
+    "swipe-daikanyama.webp": "a9d179ddf83a7960eed6ecca760ee4f5c866f17a98910ded8e8e405db9104463",
+    "reference-paper-plane.obj": "721218b3c61539c44b5aa3e0ee18aa0b54aaf225b2253bc766e9726d83d609d2",
+    "tokens.css": "fd5008e0d14bb466032827e6814a1786f6b4afee9d5b3cd64a5620eac9a51e0d",
+    "button-sizing.md": "4f83db90fb098fec9c1be1cb65c56da7e639182d5038be49b0510e95b2e16ff4",
+    "button-sizing.js": "cea4c74a306b27c8a5aa35865d81e9b4b8814bece2ecf7afb248784ddd88e9b6",
+    "glass-controls.bundle.js": "65d750766cd259609715304060d907b86ef893436d3b7d9af6f7ce088be9f945",
+    "button-motion.css": "d3f97cd43c6f994fae19091b84d8b34913b2f1a7b982957cd74bb5cc450d8dba",
+    "vote-yes.png": "2c7924436a15179ddecf78814ec378c3cee2531fdc640204b3248efb5b4e64d2",
+    "spacing.md": "cb26b3a55d7e87d53b7cb510f38397face617a32ae45ab1216a82ec4f8337f50",
+    "swipe-rome.webp": "21de1019a742275cc9a53c8823a62832fd454fdf3f00cd3431c3cb103643dc89",
+    "swipe-demo.js": "21b95c076f0a6f851a487ffe01a263708e02c1d5234710ce9569cc769e81e681",
+    "button-sizing.css": "a61aeb11b0923dfbf6084a070f1cae02826ba2a9b572160e22d8a175bf99838d",
+    "button-motion.js": "6c8d5ffa601c64f46cd51eb9359b308a37cc3144a7b4cabfdd604fecfe99d9b4",
+    "spacing-tokens.css": "6e4ab635075139fc392fd9788db3b5406f07ef8d689ecc4e700c76d256a25dda",
+    "frosted-icons.css": "bef24fc01f6c0e550d745fbee36f4c763748a44a0d6a4d12a9acf5a359962ddc"
+  }
+}
