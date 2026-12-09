@@ -4,11 +4,11 @@ body button {
   background: var(--color-action);
 }
 body button:hover:enabled {
-  color: var(--color-surface);
+  color: var(--color-on-action);
   background: var(--color-action-hover);
 }
 body button:active:enabled {
-  color: var(--color-surface);
+  color: var(--color-on-action);
   background: var(--color-action-pressed);
 }
 body button:is(.secondary, .chip, .day) {
@@ -17,13 +17,13 @@ body button:is(.secondary, .chip, .day) {
 }
 body button:is(.secondary, .chip, .day):is(:hover, :active):enabled,
 body button.day.suggested {
-  color: var(--color-action-pressed);
+  color: var(--color-text);
   background: var(--color-action-subtle);
 }
 body button.chip[aria-pressed="true"], body button.day.selected {
   color: var(--color-on-action);
   background: var(--color-action);
-  border-color: var(--color-action-pressed);
+  border-color: var(--color-text);
 }
 body .vote.no { --vote-ink: var(--color-error); }
 body .vote.maybe { --vote-ink: var(--color-maybe); }
@@ -45,7 +45,7 @@ body button:disabled:not(.goo-open, .goo-send) {
 /* Bound the glass luminance even when a bright cloud passes underneath. */
 body :is(.aceternity-pill button, button.glass-button, button.frost-pill):is(:enabled, :disabled),
 body .goo-form .goo-lenses :is(.goo-body, .goo-drop) {
-  background: rgb(36 91 216 / 92%) !important;
+  background: rgb(70 94 159 / 92%) !important;
   color: var(--color-surface) !important;
 }
 body .goo-form button:is(.goo-open, .goo-send):enabled {
@@ -57,3 +57,6 @@ body button:enabled:focus-visible {
   outline-offset: 3px;
   box-shadow: 0 0 0 3px var(--color-surface) !important;
 }
+
+/* Butter marks a key invitation or forward action; frost supports it. */
+body button:is(.sunny,#demo-action,#confirm){background:var(--button-accent-fill);color:var(--color-text)}

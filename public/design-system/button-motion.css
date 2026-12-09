@@ -42,16 +42,31 @@ body button[data-spring]:is(.secondary,.spacing-back) {
   --spring-ink: var(--color-on-butter);
 }
 body button[data-spring][aria-pressed="true"] {
-  --spring-fill: var(--color-action-pressed);
-  --spring-ink: #fff;
+  --spring-fill: var(--color-action-selected);
+  --spring-ink: var(--color-on-selected);
 }
 body button[data-spring]:hover:enabled {
   --spring-fill: var(--color-action-hover);
-  --spring-ink: #fff;
+  --spring-ink: var(--color-on-action);
 }
 body button[data-spring]:active:enabled {
   --spring-fill: var(--color-action-pressed);
-  --spring-ink: #fff;
+  --spring-ink: var(--color-on-action);
+}
+body button[data-spring]:is(.sunny,#demo-action,#confirm) {
+  --spring-fill: var(--button-accent-fill);
+  --spring-ink: var(--color-text);
+}
+body button[data-spring]:is(.secondary,.spacing-back):hover:enabled {
+  --spring-fill: #FFF7D9;
+  --spring-ink: var(--color-text);
+}
+body button[data-spring]:is(.sunny,#demo-action,#confirm):hover:enabled {
+  --spring-fill: #FFE79A;
+}
+body button[data-spring]:is(.sunny,#demo-action,#confirm,.secondary,.spacing-back):active:enabled {
+  --spring-fill: #F2D77E;
+  --spring-ink: var(--color-text);
 }
 body button[data-spring]:disabled {
   --spring-fill: #E7EDF4;
@@ -87,5 +102,5 @@ body .votes .vote button:is(:hover,:active) { transform: none; }
 @media (prefers-reduced-transparency: reduce) {
   body button[data-spring]::before { backdrop-filter: none; }
   body button[data-spring].chip { --spring-fill: #fff; }
-  body button[data-spring]:is(.secondary,.spacing-back) { --spring-fill: var(--color-butter); }
+  body button[data-spring]:is(.secondary,.spacing-back) { --spring-fill: #fff; }
 }

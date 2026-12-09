@@ -22,7 +22,7 @@ body{font-size:1.0625rem}h2{font-size:1.75rem;line-height:1.2}h3{font-size:1.375
 @media(max-width:400px){.swipe-card .trip-art{height:250px}}
 
 /* Simple, friendly symbols: quiet frost without individual glass tiles. */
-.frost-icon-gallery{gap:20px;padding:34px 24px;background:linear-gradient(115deg,#244DA8,#245BD8)}
+.frost-icon-gallery{gap:20px;padding:34px 24px;background:linear-gradient(115deg,#465E9F,#536CB5)}
 .frost-icon-surface{width:44px;height:44px;border-radius:0;background:transparent;backdrop-filter:none;box-shadow:none}
 .frost-glyph{width:24px;height:24px;filter:drop-shadow(0 1px 1px #ffffff18)}
 .frost-icon-sample{gap:6px;font-size:.8125rem;font-weight:500;color:#fff}.frost-icon-surface:hover{transform:translateY(-1px) scale(1.04)}
