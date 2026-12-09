@@ -5,14 +5,17 @@ This version lives at `/design-system-morning-frost/`.
 
 ## Material
 
-Translucent pearl surfaces over slow, organic paper gradients. Labels stay crisp
-in Midnight Ink (#173655); blur belongs to the backing only. Morning Mist
-(#F5F5F5), Open Sky (#DDEDF9), pearl white and periwinkle form the cool base.
-Butter (#FFF0B3) softly marks the next action. The Create trip label has no arrow.
-Functional back and submit icons retain their meaning.
+Keep the original rounded controls, their defined fills, and their playful bounce.
+The moving paper gradient belongs behind the controls and cards. It now uses
+only Morning Mist (#F5F5F5), Open Sky (#DDEDF9), pearl white, and powder blues
+(#C7DDF2, #DBE7F4, #B8D3EC, #CADBF0). No yellow or lavender washes.
 
-The water specimen uses a slightly cooler wash; the air specimen is softer and
-more neutral. Grain is deliberately fine rather than a visible noisy texture.
+Butter (#FFF0B3) remains a small accent on the original primary CTA; the original
+periwinkle and neutral frost fills are inherited unchanged. Create trip has no
+extra arrow. Functional back and submit icons retain their meaning.
+
+The water specimen uses a slightly stronger blue wash; the air specimen is softer.
+Grain is deliberately fine rather than a visible noisy texture.
 
 ## Motion and geometry
 
@@ -26,7 +29,8 @@ A static CSS gradient is available if WebGL cannot initialize.
 The inherited button geometry remains 44 / 48 / 52 pt, with 44 pt icon targets,
 20 pt Mini icons and the same spacing specification. Pressing animates the
 visible surface inside the fixed target; the existing 560 ms spring is retained.
-Reduced transparency and increased contrast use solid light control surfaces.
+Reduced transparency and increased contrast use solid card backings.
+Buttons inherit the original system’s accessibility and state rules.
 
 The palette under translucent controls is deliberately light and controlled;
 do not reuse these opacity values over arbitrary photography. Validate actual

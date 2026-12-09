@@ -13,9 +13,9 @@ const toggle = document.getElementById('frost-drift');
 const status = document.getElementById('frost-drift-status');
 const mounts = [];
 const palettes = {
-  air: ['#F5F5F5', '#DDEDF9', '#E7E5F2', '#FFFFFF', '#FFF5D5'],
-  water: ['#DDEDF9', '#BDD7E6', '#F5F5F5', '#DCDDF1', '#FFFFFF'],
-  morning: ['#F5F5F5', '#FFF0B3', '#DDEDF9', '#FFFFFF', '#DCDDF1'],
+  air: ['#F5F5F5', '#DDEDF9', '#C7DDF2', '#FFFFFF', '#DBE7F4'],
+  water: ['#DDEDF9', '#B8D3EC', '#F5F5F5', '#CADBF0', '#FFFFFF'],
+  morning: ['#F5F5F5', '#DDEDF9', '#C7DDF2', '#FFFFFF', '#DBE7F4'],
 };
 const sizing = Object.fromEntries(Object.entries(defaultObjectSizing).map(([key, value]) => [
   `u_${key}`, key === 'fit' ? ShaderFitOptions.cover : value,

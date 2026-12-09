@@ -1,8 +1,5 @@
 /* Variation B — Morning Frost. The preserved design-system route is unchanged. */
 .frost-variation {
-  --button-primary-fill: linear-gradient(145deg, #ffffffa3, #ddedf975 50%, #a8b9e95e);
-  --button-accent-fill: linear-gradient(145deg, #ffffffe0, #fff0b380 65%, #dde9f578);
-  --button-secondary-fill: linear-gradient(145deg, #ffffffa8, #f5f5f56e);
   background: #F5F5F5;
 }
 .frost-variation header {
@@ -19,8 +16,8 @@
   z-index: -1;
   overflow: hidden;
   pointer-events: none;
-  background: radial-gradient(ellipse at 10% 30%, #fff0b378, transparent 65%),
-    radial-gradient(ellipse at 90% 80%, #a8b9e963, transparent 65%),
+  background: radial-gradient(ellipse at 10% 30%, #c7ddf280, transparent 65%),
+    radial-gradient(ellipse at 90% 80%, #b8d3ec75, transparent 65%),
     linear-gradient(145deg, #F5F5F5, #DDEDF9 60%, #F5F5F5);
 }
 .paper-flow[data-paper-state="ready"] { background: transparent; }
@@ -76,61 +73,19 @@
 .frost-variation .paper-popup::before { display: none; }
 .frost-variation .goo-stage { position: relative; isolation: isolate; background: transparent; }
 .frost-variation .glass-demo {
-  background: radial-gradient(ellipse at 90% 30%, #fff0b36b, transparent 65%),
-    linear-gradient(130deg, #DDEDF9, #E8E9F2, #F5F5F5);
+  background: radial-gradient(ellipse at 90% 30%, #c7ddf280, transparent 65%),
+    linear-gradient(130deg, #DDEDF9, #DBE7F4, #F5F5F5);
 }
-body.frost-variation button[data-spring] {
-  --spring-fill: var(--button-primary-fill);
-  --spring-ink: #173655;
-}
-body.frost-variation button[data-spring]:is(.secondary,.chip,.spacing-back) {
-  --spring-fill: var(--button-secondary-fill);
-}
-body.frost-variation button[data-spring]:is(.sunny,#demo-action,#confirm) {
-  --spring-fill: var(--button-accent-fill);
-}
-body.frost-variation button[data-spring]::before {
-  backdrop-filter: blur(18px) saturate(.85);
-  -webkit-backdrop-filter: blur(18px) saturate(.85);
-  box-shadow: inset 0 1px 0 #ffffffe0, inset 0 -1px 0 #17365508, 0 5px 14px #1736550b;
-}
-body.frost-variation button[data-spring]:hover:enabled {
-  --spring-fill: linear-gradient(145deg, #ffffffd9, #dde9f5a6);
-}
-body.frost-variation button[data-spring]:is(.sunny,#demo-action,#confirm):hover:enabled {
-  --spring-fill: linear-gradient(145deg, #ffffffd9, #fff0b3b0);
-}
-body.frost-variation button[data-spring]:active:enabled,
-body.frost-variation button[data-spring][aria-pressed="true"] {
-  --spring-fill: linear-gradient(145deg, #ddedf9e6, #a8b9e9b3);
-  --spring-ink: #173655;
-}
-body.frost-variation button[data-spring]:disabled {
-  --spring-fill: #eff1f3;
-  --spring-ink: #526780;
-}
-body.frost-variation :is(.aceternity-pill button, button.glass-button, button.frost-pill):is(:enabled,:disabled),
-body.frost-variation .goo-form .goo-lenses :is(.goo-body,.goo-drop) {
-  background: linear-gradient(145deg, #ffffffa8, #ddedf978 65%, #fff0b357) !important;
-  color: #173655 !important;
-  backdrop-filter: blur(18px) saturate(.85);
-  -webkit-backdrop-filter: blur(18px) saturate(.85);
-}
-body.frost-variation .goo-form :is(input,.goo-envelope,.goo-send,.goo-open,.goo-confirmation) { color: #173655 !important; }
-body.frost-variation .goo-form input { caret-color: #173655; }
-body.frost-variation .goo-form input::placeholder { color: #526780; opacity: 1; }
-body.frost-variation .goo-form button:is(.goo-open,.goo-send):enabled { color: #173655 !important; }
+/* Buttons inherit the original system: defined fills, readable labels, and playful springs. */
 .frost-variation .note { background: #ffffff82; }
 .frost-variation .design-jump-links a { background: #ffffff99; }
 .frost-variation .design-jump-links a:hover { color: #173655; background: #ddedf9; }
 .frost-material-note { margin-top: 24px; max-width: 850px; }
 .frost-material-note a { color: #465E9F; }
 @media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
-  .frost-variation .size-demo, .frost-variation .availability-glass { background: #F5F5F5; backdrop-filter: none; }
-  body.frost-variation button[data-spring] { --spring-fill: #DDEDF9; }
-  body.frost-variation button[data-spring]:is(.secondary,.chip,.spacing-back) { --spring-fill: #fff; }
-  body.frost-variation button[data-spring]:is(.sunny,#demo-action,#confirm) { --spring-fill: #FFF0B3; }
-  body.frost-variation button[data-spring]::before { backdrop-filter: none; }
-  body.frost-variation :is(.aceternity-pill button, button.glass-button, button.frost-pill):is(:enabled,:disabled),
-  body.frost-variation .goo-form .goo-lenses :is(.goo-body,.goo-drop) { background: #DDEDF9 !important; backdrop-filter: none; }
+  .frost-variation .size-demo, .frost-variation .availability-glass {
+    background: #F5F5F5;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
 }
