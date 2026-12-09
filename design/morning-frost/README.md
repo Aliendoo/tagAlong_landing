@@ -15,7 +15,12 @@ Butter (#FFF0B3) remains a small accent on the original primary CTA; the origina
 periwinkle and neutral frost fills are inherited unchanged. Create trip has no
 extra arrow. Functional back and submit icons retain their meaning.
 
-The water specimen uses a slightly stronger blue wash; the air specimen is softer.
+The availability specimens restore a directional 125-degree dark-to-light gradient:
+Midnight Ink (#173655) to Soft Blue (#759CD0), and Soft Blue to Open Sky (#DDEDF9).
+The gradient shifts gently over 18 seconds, then reverses smoothly. A low-opacity
+Paper shader adds a soft moving sheen without obscuring the directional gradient.
+The frosted content pane uses 76% white to keep labels legible over the dark end.
+The same Gentle drift toggle and reduced-motion preferences pause both layers.
 Grain is deliberately fine rather than a visible noisy texture.
 
 ## Motion and geometry
