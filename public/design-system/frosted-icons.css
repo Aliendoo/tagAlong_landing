@@ -22,7 +22,7 @@ body{font-size:1.0625rem}h2{font-size:1.75rem;line-height:1.2}h3{font-size:1.375
 @media(max-width:400px){.swipe-card .trip-art{height:250px}}
 
 /* Simple, friendly symbols: quiet frost without individual glass tiles. */
-.frost-icon-gallery{gap:20px;padding:34px 24px;background:radial-gradient(ellipse at 10% 0%,#759cd035,transparent 65%),linear-gradient(115deg,#35577c,#45688c)}
+.frost-icon-gallery{gap:20px;padding:34px 24px;background:linear-gradient(115deg,#244DA8,#245BD8)}
 .frost-icon-surface{width:44px;height:44px;border-radius:0;background:transparent;backdrop-filter:none;box-shadow:none}
 .frost-glyph{width:24px;height:24px;filter:drop-shadow(0 1px 1px #ffffff18)}
 .frost-icon-sample{gap:6px;font-size:.8125rem;font-weight:500;color:#fff}.frost-icon-surface:hover{transform:translateY(-1px) scale(1.04)}
@@ -33,5 +33,5 @@ body{font-size:1.0625rem}h2{font-size:1.75rem;line-height:1.2}h3{font-size:1.375
 .frost-icon-gallery{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;max-width:680px;padding:20px 16px;border-radius:20px}
 .frost-icon-gallery .frost-glyph{width:20px;height:20px;max-width:20px;max-height:20px;flex:none}
 .frost-icon-surface{width:44px;height:44px}.frost-icon-sample{gap:2px;font-size:12px;line-height:1.4}
-.design-jump-links{display:flex;gap:8px;flex-wrap:wrap;padding:24px 0 0}.design-jump-links a{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border-radius:999px;background:#ddedf9;color:#173655;font:600 14px/1.4 Manrope;text-decoration:none}.design-jump-links a:hover{background:#759cd0;color:#153250}.design-jump-links a:focus-visible{outline:2px solid #173655;outline-offset:3px}#colors-gradients,#frosted-icons,#button-sizing,#spacing,#swipe-demo{scroll-margin-top:24px}
+.design-jump-links{display:flex;gap:8px;flex-wrap:wrap;padding:24px 0 0}.design-jump-links a{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border-radius:999px;background:#ddedf9;color:#173655;font:600 14px/1.4 Manrope;text-decoration:none}.design-jump-links a:hover{background:var(--color-action);color:var(--color-on-action)}.design-jump-links a:focus-visible{outline:2px solid #173655;outline-offset:3px}#colors-gradients,#frosted-icons,#button-sizing,#spacing,#swipe-demo{scroll-margin-top:24px}
 @media(max-width:520px){.frost-icon-gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 8px}}

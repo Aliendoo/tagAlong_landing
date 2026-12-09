@@ -45,7 +45,7 @@ body button:disabled:not(.goo-open, .goo-send) {
 /* Bound the glass luminance even when a bright cloud passes underneath. */
 body :is(.aceternity-pill button, button.glass-button, button.frost-pill):is(:enabled, :disabled),
 body .goo-form .goo-lenses :is(.goo-body, .goo-drop) {
-  background: rgb(7 85 138 / 92%) !important;
+  background: rgb(36 91 216 / 92%) !important;
   color: var(--color-surface) !important;
 }
 body .goo-form button:is(.goo-open, .goo-send):enabled {

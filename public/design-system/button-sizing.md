@@ -31,7 +31,7 @@ Reserve width and height at the current text size across idle, pressed, loading,
 
 Use round capsules with a playful spring: compress the inner visual layer to 0.96 × 0.90 over 90 ms, release to 1.06 × 1.08, then settle through 0.98 × 0.97 and 1.015 × 1.02 to 1 over 560 ms. The hit region and surrounding layout remain fixed. Reduce Motion removes scale/bounce. Keep a visible press-color change. Vote buttons are momentary actions; no selected state. Tap immediately moves the card and centers the chosen sticker on it.
 
-Midnight Ink #153250 on Action Blue #759CD0 is the standard pairing. Use #173655 on light frosted surfaces. White labels require a reliably dark backing. Test glass over its actual backgrounds. Aim for 4.5:1 normal text contrast and 3:1 for essential control graphics. Provide solid backgrounds for Reduce Transparency.
+White #FFFFFF on Action Blue #245BD8 is the standard primary pairing (5.89:1). The darker gradient endpoint #1B4CBD increases contrast to 7.46:1. Use Midnight Ink #173655 on Butter Yellow #FFF0B3 (10.83:1) for warm accents. Use #173655 on light frosted surfaces. White labels require a reliably dark backing. Test glass over its actual backgrounds. Aim for 4.5:1 normal text contrast and 3:1 for essential control graphics. Provide solid backgrounds for Reduce Transparency.
 
 ## SwiftUI implementation pattern
 

@@ -1,7 +1,7 @@
 /* Round, springy surfaces inside fixed button hit areas. */
 :root { --button-spring-duration: 560ms; --button-spring-press: .96 .90; }
 body button[data-spring] {
-  --spring-fill: linear-gradient(165deg, color-mix(in srgb, var(--color-action) 90%, white), var(--color-action));
+  --spring-fill: var(--button-primary-fill);
   --spring-ink: var(--color-on-action);
   position: relative;
   isolation: isolate;
@@ -36,6 +36,10 @@ button[data-spring] > .spring-label {
 body button[data-spring]:is(.secondary,.chip,.spacing-back) {
   --spring-fill: linear-gradient(150deg, #ffffffed, #ddedf9dc);
   --spring-ink: var(--color-text);
+}
+body button[data-spring]:is(.secondary,.spacing-back) {
+  --spring-fill: var(--button-secondary-fill);
+  --spring-ink: var(--color-on-butter);
 }
 body button[data-spring][aria-pressed="true"] {
   --spring-fill: var(--color-action-pressed);
@@ -82,5 +86,6 @@ body .votes .vote button:is(:hover,:active) { transform: none; }
 }
 @media (prefers-reduced-transparency: reduce) {
   body button[data-spring]::before { backdrop-filter: none; }
-  body button[data-spring]:is(.secondary,.chip,.spacing-back) { --spring-fill: #fff; }
+  body button[data-spring].chip { --spring-fill: #fff; }
+  body button[data-spring]:is(.secondary,.spacing-back) { --spring-fill: var(--color-butter); }
 }
