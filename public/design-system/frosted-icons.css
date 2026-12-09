@@ -28,3 +28,10 @@ body{font-size:1.0625rem}h2{font-size:1.75rem;line-height:1.2}h3{font-size:1.375
 .frost-icon-sample{gap:6px;font-size:.8125rem;font-weight:500;color:#fff}.frost-icon-surface:hover{transform:translateY(-1px) scale(1.04)}
 @media(max-width:800px){.frost-icon-gallery{gap:22px 14px}}
 @media(prefers-reduced-motion:reduce){.frost-icon-surface:hover{transform:none}}
+
+/* Compact Mini glyphs, independently sized from their interaction area. */
+.frost-icon-gallery{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;max-width:680px;padding:20px 16px;border-radius:20px}
+.frost-icon-gallery .frost-glyph{width:20px;height:20px;max-width:20px;max-height:20px;flex:none}
+.frost-icon-surface{width:44px;height:44px}.frost-icon-sample{gap:2px;font-size:12px;line-height:1.4}
+.design-jump-links{display:flex;gap:8px;flex-wrap:wrap;padding:24px 0 0}.design-jump-links a{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border-radius:999px;background:#ddedf9;color:#173655;font:600 14px/1.4 Manrope;text-decoration:none}.design-jump-links a:hover{background:#759cd0;color:#153250}.design-jump-links a:focus-visible{outline:2px solid #173655;outline-offset:3px}#colors-gradients,#frosted-icons,#button-sizing,#spacing,#swipe-demo{scroll-margin-top:24px}
+@media(max-width:520px){.frost-icon-gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 8px}}
